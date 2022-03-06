@@ -1,12 +1,12 @@
-Star Wars Resistence Social Network
+# Star Wars Resistence Social Network
 
-Descrição do problema
+## Descrição do problema
 
 O império continua sua luta incessante de dominar a galáxia, tentando ao máximo expandir seu território e eliminar os rebeldes. 
 
 Você, como um soldado da resistência, foi designado para desenvolver um sistema para compartilhar recursos entre os rebeldes.
 
-Requisitos funcionais
+## Requisitos funcionais
 
 Você irá desenvolver uma API REST (sim, nós levamos a arquitetura da aplicação a sério mesmo no meio de uma guerra), ao qual irá armazenar informação sobre os rebeldes, bem como os recursos que eles possuem.
 Adicionar rebeldes
@@ -14,11 +14,11 @@ Adicionar rebeldes
 Um rebelde deve ter um nome, idade, gênero, localização (latitude, longitude e nome, na galáxia, da base ao qual faz parte).
 Um rebelde também possui um inventário que deverá ser passado na requisição com os recursos em sua posse.
 
-Atualizar localização do rebelde
+## Atualizar localização do rebelde
 
 Um rebelde deve possuir a capacidade de reportar sua última localização, armazenando a nova latitude/longitude/nome (não é necessário rastrear as localizações, apenas sobrescrever a última é o suficiente).
 
-Reportar o rebelde como um traidor
+## Reportar o rebelde como um traidor
 
 Eventualmente algum rebelde irá trair a resistência e se aliar ao império. Quando isso acontecer, nós precisamos informar que o rebelde é um traidor.
 
@@ -28,11 +28,11 @@ Um rebelde é marcado como traidor quando, ao menos, três outros rebeldes repor
 
 Uma vez marcado como traidor, os itens do inventário se tornam inacessíveis (eles não podem ser negociados com os demais).
 
-Rebeldes não podem Adicionar/Remover itens do seu inventário
+## Rebeldes não podem Adicionar/Remover itens do seu inventário
 
 Seus pertences devem ser declarados quando eles são registrados no sistema. Após isso eles só poderão mudar seu inventário através de negociação com os outros rebeldes.
 
-Negociar itens
+## Negociar itens
 
 Os rebeldes poderão negociar itens entre eles.
 
@@ -42,35 +42,30 @@ Ambos os lados deverão oferecer a mesma quantidade de pontos. Por exemplo, 1 ar
 
 A negociação em si não será armazenada, mas os itens deverão ser transferidos de um rebelde a outro.
 
-ITEM
-PONTOS
-1 Arma
-4
-1 Munição
-3
-1 Água
-2
-1 Comida
-1
+ITEM ------------- PONTOS
+1 Arma ----------- 4
+1 Munição -------- 3
+1 Água ----------- 2
+1 Comida --------- 1
 
 
-Relatórios
+## Relatórios
 
-A API deve oferecer os seguintes relatórios:
-Porcentagem de traidores.
-Porcentagem de rebeldes.
-Quantidade média de cada tipo de recurso por rebelde (Ex: 2 armas por rebelde).
-Pontos perdidos devido a traidores.
+### A API deve oferecer os seguintes relatórios:
+* Porcentagem de traidores.
+* Porcentagem de rebeldes.
+* Quantidade média de cada tipo de recurso por rebelde (Ex: 2 armas por rebelde).
+* Pontos perdidos devido a traidores.
 
-Requisitos não funcionais
+## Requisitos não funcionais
 
-Deverá ser utilizado Java, Spring boot, Spring Data, Hibernate (pode ser usado o banco de dados H2) e como gerenciador de dependência Maven ou Gradle.
-Não será necessário autenticação.
-Nós ainda nos preocupamos com uma programação adequada (código limpo) e técnicas de arquitetura, você deve demonstrar que é um digno soldado da resistência através das suas habilidades.
-Não esqueça de documentar os endpoints da sua API e fornecer uma forma de usá-los.
-Sua API deve estar minimamente coberta por testes (Unitários e/ou integração).
+* Deverá ser utilizado Java, Spring boot, Spring Data, Hibernate (pode ser usado o banco de dados H2) e como gerenciador de dependência Maven ou Gradle.
+* Não será necessário autenticação.
+* Nós ainda nos preocupamos com uma programação adequada (código limpo) e técnicas de arquitetura, você deve demonstrar que é um digno soldado da resistência através das suas habilidades.
+* Não esqueça de documentar os endpoints da sua API e fornecer uma forma de usá-los.
+* Sua API deve estar minimamente coberta por testes (Unitários e/ou integração).
 
-Observações
+## Observações
 
 Da descrição acima você pode escrever uma solução básica ou adicionar requisitos não descritos.
 Use seu tempo com sabedoria; Uma solução ótima e definitiva pode levar muito tempo para ser efetiva na guerra, então você deve trazer a melhor solução possível, que leve o mínimo de tempo, mas que ainda seja capaz de demonstrar suas habilidades e provar que você é um soldado valioso para a resistência.
