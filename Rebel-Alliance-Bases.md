@@ -1,4 +1,3 @@
-# Rebel Alliance
 Algumas das bases rebeldes canônnicas registradas. Estas são usadas neste projeto.
 
 * [Cassidode VI](https://starwars.fandom.com/wiki/Cassidode_VI_rebel_outpost)
