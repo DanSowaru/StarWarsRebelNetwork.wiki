@@ -42,11 +42,12 @@ Ambos os lados deverão oferecer a mesma quantidade de pontos. Por exemplo, 1 ar
 
 A negociação em si não será armazenada, mas os itens deverão ser transferidos de um rebelde a outro.
 
-ITEM ------------- PONTOS
-1 Arma ----------- 4
-1 Munição -------- 3
-1 Água ----------- 2
-1 Comida --------- 1
+ITEM ------------- PONTOS.
+
+1. Arma ----------- 4
+1. Munição -------- 3
+1. Água ----------- 2
+1. Comida --------- 1
 
 
 ## Relatórios
