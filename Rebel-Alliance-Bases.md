@@ -1,6 +1,5 @@
 Algumas das bases rebeldes canônnicas registradas. Estas são usadas neste projeto.
 
-* [Cassidode VI](https://starwars.fandom.com/wiki/Cassidode_VI_rebel_outpost)
 * [Crait](https://starwars.fandom.com/wiki/Crait_outpost)
 * [Dantooine](https://starwars.fandom.com/wiki/Dantooine_base)
 * [Hope Station](https://starwars.fandom.com/wiki/Hope_Station)
